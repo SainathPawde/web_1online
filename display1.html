@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+            height: 50px;
+        }
+        .main{
+            border: 5px solid black;
+           /* width: 90%;*/
+            height: 500px;
+            display: flex;
+            padding: 20px;
+        }
+
+       .main1{
+            border: 2px solid red;
+            height: 100%;
+            width: 50%;
+            margin-right: 10px;
+            display: flex;
+            padding: 20px;
+            justify-content: space-evenly;
+        }
+        .main2{
+            border: 2px solid blue;
+            height: 100%;
+            width: 50%;
+            margin-left: 10px;
+            display: flex;
+            justify-content: space-evenly;
+            padding: 20px;
+        }
+
+    #fchild1,#fchild2{
+            border: 2px solid slateblue;
+            height: 100%;
+            width: 40%;
+            
+        }
+
+        #schild1, #schild2, #schild3{
+            border: 2px solid orange;
+            height: 100%;
+            width: 30%;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="main">
+        <div class="main1">
+            <div id="fchild1"></div>
+            <div id="fchild2"></div>
+        </div>
+        <div class="main2">
+            <div id="schild1"></div>
+            <div id="schild2"></div>
+            <div id="schild3"></div>
+            
+        </div>
+    </div>
+</body>
+</html>
